@@ -8,11 +8,11 @@ How can i create a Bossbar?
 
 How can i set health percent of Bossbar?
 
-`
-// first value: current health percent
+`// first value: current health percent`
 
-// second value: maximum health percent (this a optional option)
-$bossbar->setHealthPercent(1, 1); // this fulls the bossbar`
+`// second value: maximum health percent (this a optional option)`
+
+`$bossbar->setHealthPercent(1, 1); // this fulls the bossbar`
 
 How can i set/change title of Bossbar?
 
