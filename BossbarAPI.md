@@ -10,6 +10,7 @@ How can i set health percent of Bossbar?
 
 `
 // first value: current health percent
+
 // second value: maximum health percent (this a optional option)
 $bossbar->setHealthPercent(1, 1); // this fulls the bossbar`
 
