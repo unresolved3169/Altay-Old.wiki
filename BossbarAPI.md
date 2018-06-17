@@ -16,7 +16,7 @@ $bossbar = new Bossbar($title, $currentHealth, $maxHealth);
 ```php
 $currentHealth = 1;
 $maxHealth = 1; // optional
-$bossbar->setHealthPercent($currentHealth, $maxHealth); // this fulls the bossbar
+$bossbar->setHealthPercent($currentHealth, $maxHealth); // fill this bossbar
 ```
 
 #### How can I set/change title of Bossbar?
