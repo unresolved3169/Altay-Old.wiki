@@ -37,9 +37,9 @@ $bossbar->showTo($player);
 $bossbar->hideFrom($player);
 ```
 
-**NOTE:** If you need update manual bossbar for a player, you can use this
+**NOTE:** If you changed title or health percent of bossbar, you should update bossbar to all viewers, so you can use this
 ```php
-$bossbar->updateFor($player);
+$bossbar->updateForAll();
 ```
 
 **Other Funtions of Bossbar:**
