@@ -7,7 +7,7 @@ Altay's bossbar api is very simple! Lets read the blog.
 ```php
 $title = "title"; // optional, default value: Altay Bossbar API
 $currentHealth = 1; // optional, default value: 1
-$maxHealth = 1; // optional default value: 1
+$maxHealth = 1; // optional, default value: 1
 $bossbar = new Bossbar($title, $currentHealth, $maxHealth);
 ```
 
