@@ -37,7 +37,7 @@ $bossbar->showTo($player);
 $bossbar->hideFrom($player);
 ```
 
-**NOTE:** If you need update bossbar for a player, you can use this
+**NOTE:** If you need update manual bossbar for a player, you can use this
 ```php
 $bossbar->updateFor($player);
 ```
