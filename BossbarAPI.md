@@ -42,7 +42,7 @@ $bossbar->hideFrom($player);
 $bossbar->updateFor($player);
 ```
 
-**Other Funtions of Bossbar***:
+**Other Funtions of Bossbar:**
 ```php
 $bossbar->getTitle(); // type: string , gets title
 $bossbar->getHealthPercent(); // type: float , gets current health percentage
