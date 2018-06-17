@@ -1,35 +1,45 @@
-Bossbar API
+### Bossbar API
 
 Altay's bossbar api is very simple! Lets read the blog.
 
-How can i create a Bossbar?
+#### How can I create a Bossbar?
 
-`$bossbar = new Bossbar();`
+```php
+$bossbar = new Bossbar();
+```
 
-How can i set health percent of Bossbar?
+#### How can I set health percent of Bossbar?
 
-`// first value: current health percent`
+```php
+$currentHealth = 1;
+$maxHealth = 1; // optional
+$bossbar->setHealthPercent($currentHealth, $maxHealth); // this fulls the bossbar
+```
 
-`// second value: maximum health percent (this a optional option)`
+#### How can I set/change title of Bossbar?
 
-`$bossbar->setHealthPercent(1, 1); // this fulls the bossbar`
+```php
+$bossbar->setTitle("test");
+```
 
-How can i set/change title of Bossbar?
+#### Show bossbar to a player:
 
-`$bossbar->setTitle("test");`
+```php
+$bossbar->showTo($player);
+```
 
-Show bossbar to a player:
+#### Hide bossbar from a player:
 
-`$bossbar->showTo($player);`
+```php
+$bossbar->hideFrom($player);
+```
 
-Hide bossbar from a player:
+**NOTE:** If you changed title or health percent of bassbar, you should send a update to player, so you must use this:
 
-`$bossbar->hideFrom($player);`
-
-if you changed title or health percent of bassbar, you should send a update to player, so you must use this:
-
-`$bossbar->updateFor($player);`
+```php
+$bossbar->updateFor($player);
+```
 
 End.
 
-This is very simple :)
+Yup, that's it. It's that simple 😄 .
