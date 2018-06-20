@@ -37,17 +37,13 @@ $bossbar->showTo($player);
 $bossbar->hideFrom($player);
 ```
 
-**NOTE:** If you changed title or health percent of bossbar, you should update bossbar to all viewers, so you can use this
-```php
-$bossbar->updateForAll();
-```
-
 **Other Funtions of Bossbar:**
 ```php
 $bossbar->getTitle(); // type: string , gets title
 $bossbar->getHealthPercent(); // type: float , gets current health percentage
 $bossbar->getMaxHealthPercent(); // type: float , gets maximum health percentage
 $bossbar->getViewers(); // type: array , gets viewers of bossbar
+$bossbar->updateForAll(); // updates bossbar to viewers, (internal use)
 ```
 
 End.
