@@ -1,4 +1,5 @@
 Welcome to the Altay's form api (spoon of pmmp)
+This wiki is written for noob devs
 
 ### Form Types
 
@@ -6,6 +7,22 @@ Welcome to the Altay's form api (spoon of pmmp)
 - CustomForm (dropdown, slider, stepslider, label, input, title and description)
 - ModalForm (yes button, no button, title, description)
 - ServerSettingsForm (like CustomForm, additional formicon)
+
+### Namespaces of Files (for noobs):
+
+```php
+use pocketmine\form\Form;
+use pocketmine\form\MenuForm;
+use pocketmine\form\CustomForm;
+use pocketmine\form\ModalForm;
+use pocketmine\form\ServerSettingsForm;
+use pocketmine\form\element\Dropdown;
+use pocketmine\form\element\Slider;
+use pocketmine\form\element\StepSlider;
+use pocketmine\form\element\Input;
+use pocketmine\form\FormIcon;
+use pocketmine\form\element\Label;
+use pocketmine\form\element\FormElement;
 
 ## Creating a MenuForm:
 
