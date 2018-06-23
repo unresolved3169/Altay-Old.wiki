@@ -32,14 +32,14 @@ $buttons = [];
 $buttons[] = new MenuOption("text of button");
 $form = new class("Title", "Description", $buttons) extends MenuForm{
 
- public function onSubmit(Player $player) : ?Form{ // response part of form
-  //you can get selected button with MenuForm::getSelectedOption() function
-  // also you can use MenuForm::getSelectedOptionIndex() function for get index of selected option.
-  // like this:
-  if($this->getSelectedOption()->getText() === "text of button") {
-   //...
-  }
-  return null; // if you want send a form after this form, you should return it, except that one return null.
- }
+    public function onSubmit(Player $player) : ?Form{ // response part of form
+        //you can get selected button with MenuForm::getSelectedOption() function
+        // also you can use MenuForm::getSelectedOptionIndex() function for get index of selected option.
+        // like this:
+        if($this->getSelectedOption()->getText() === "text of button") {
+             // ...    
+        }
+        return null; // if you want send a form after this form, you should return it, except that one return null.
+    }
 };
 ```
