@@ -1,5 +1,5 @@
 Welcome to the Altay's form api (fork of pmmp)    
-This wiki is written for noob devs
+This wiki is written for **noob** devs
 
 ### Form Types
 
